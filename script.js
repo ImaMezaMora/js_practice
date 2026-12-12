@@ -47,3 +47,24 @@ console.log(sumar(100, 250));
 console.log(sumar(2, 2));
 
 const sumarFlecha = (a, b) => a + b;
+
+let miPerfil = {
+    nombre: "Imanol",
+    edad: 20,
+    país: "Venezuela",
+    meta: "Trabajar en Osaka",
+    esProgramador: true,
+    lenguajesFavortitos: ["JavaScript", "HTML", "CSS"]
+};
+
+console.log(miPerfil);
+
+console.log("Hola, soy " + miPerfil.nombre);
+console.log("Mi meta es " + miPerfil.meta);
+console.log("Mi lenguaje favorito es " + miPerfil.lenguajesFavortitos[0]);
+
+miPerfil.edad = 21;
+console.log("El próximo año tendré " + miPerfil.edad + "años");
+
+miPerfil.comidaFavorita = "Arepa";
+console.log("Mi comida favortita es la " + miPerfil.comidaFavorita);
