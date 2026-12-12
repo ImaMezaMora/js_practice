@@ -68,3 +68,9 @@ console.log("El próximo año tendré " + miPerfil.edad + "años");
 
 miPerfil.comidaFavorita = "Arepa";
 console.log("Mi comida favortita es la " + miPerfil.comidaFavorita);
+
+let boton = document.getElementById("miBoton");
+
+boton.addEventListener("click", function() {
+    alert("¡Hola Imanol! Acabas de manipular el DOM con JavaSript 🚀");
+});
